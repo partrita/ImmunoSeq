@@ -5,7 +5,7 @@ requires-python = ">=3.12"
 dependencies = [
     "bloom-filter2==2.0.0",
     "click>=8.3.1",
-    "filelock>=4.2.4",
+    "filelock>=4.3.0",
     "fsspec>=2026.9.0",
     "ipykernel>=7.1.0",
     "matplotlib==3.10.5",
